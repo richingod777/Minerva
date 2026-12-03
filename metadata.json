@@ -1,0 +1,10 @@
+{
+  "name": "密涅瓦學習法思考引擎 claude版",
+  "description": "專為高一學生打造的數位書院思考訓練引擎，透過密涅瓦七大思考習慣（HCs）、蘇格拉底對話、哈柏露塔思辨與 AI 協力評量培養獨立批判思維。",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

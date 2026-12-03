@@ -1,0 +1,326 @@
+[
+  {
+    "id": "rightproblem",
+    "tag": "#rightproblem",
+    "name": "確立正確問題",
+    "definition": "評估與定義問題本身是否正確，避免為錯誤的問題尋找答案。",
+    "coreQuestions": [
+      "這個問題背後的真正目標是什麼？我們是不是把「手段」誤當成「目標」？",
+      "題目預設了哪些尚未驗證的前提？如果前提不成立，原本的問題還存在嗎？",
+      "有沒有更本質、更能解決根源問題的問法？"
+    ],
+    "rubric": {
+      "1": "缺乏知識，無法說明該思考習慣的意義。",
+      "2": "能說出概念，但應用有明顯錯誤。",
+      "3": "能在提示下基本正確應用。",
+      "4": "能獨立且完整地應用，並說明理由。",
+      "5": "能深刻且創新地應用，並遷移到新情境。"
+    },
+    "wizardFields": [
+      {
+        "key": "surface_problem",
+        "label": "步驟 1：表面問題描述",
+        "placeholder": "目前簡報或大家直覺以為要解決的問題是什麼？",
+        "helperText": "先用一句話寫出目前最表層的疑問，先不用急著給解方。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "hidden_assumptions",
+        "label": "步驟 2：檢查隱藏前提與誤區",
+        "placeholder": "原本的問法可能忽略了哪個關鍵因素，或誤把現象當成原因？",
+        "helperText": "想想看：如果照原本的問法直接求解，可能會掉進什麼陷阱？",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "reframed_problem",
+        "label": "步驟 3：重新定義的正確核心問題",
+        "placeholder": "請寫出一個更精準、能直指本質的新問題陳述。",
+        "helperText": "好的問題應該具體、可檢驗，且不預設單一解方。",
+        "required": true,
+        "inputType": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "breakitdown",
+    "tag": "#breakitdown",
+    "name": "拆解問題",
+    "definition": "將複雜難題拆解為多個可單獨分析與處理的子成分。",
+    "coreQuestions": [
+      "這個大問題可以依時間、空間、因果或系統層級切成哪些獨立子問題？",
+      "各子問題之間有沒有重複遺漏（MECE 原則）或先後相依關係？",
+      "哪一個子成分是撬動整體的關鍵槓桿？"
+    ],
+    "rubric": {
+      "1": "缺乏知識，無法說明該思考習慣的意義。",
+      "2": "能說出概念，但應用有明顯錯誤。",
+      "3": "能在提示下基本正確應用。",
+      "4": "能獨立且完整地應用，並說明理由。",
+      "5": "能深刻且創新地應用，並遷移到新情境。"
+    },
+    "wizardFields": [
+      {
+        "key": "subtask_1",
+        "label": "步驟 1：第 1 個核心子問題（必填）",
+        "placeholder": "例如：地質與地層物理條件分析...",
+        "helperText": "請將複雜任務拆解為 3 至 5 個可獨立檢驗的子任務，先寫出第一個。",
+        "required": true,
+        "inputType": "text"
+      },
+      {
+        "key": "subtask_2",
+        "label": "步驟 2：第 2 個核心子問題（必填）",
+        "placeholder": "例如：極端水文或外力觸發閾值評估...",
+        "helperText": "確保第 2 個子問題與第 1 個之間界線清楚、不互相重疊。",
+        "required": true,
+        "inputType": "text"
+      },
+      {
+        "key": "subtask_3",
+        "label": "步驟 3：第 3 個核心子問題（必填）",
+        "placeholder": "例如：空間分布與人員暴露風險盤點...",
+        "helperText": "思考還有哪個獨立面向必須單獨調查，才能拼出全貌。",
+        "required": true,
+        "inputType": "text"
+      },
+      {
+        "key": "subtask_4",
+        "label": "步驟 4：第 4 個子問題（選填，可強化完整度）",
+        "placeholder": "例如：監測預警與應變機制可行性...",
+        "helperText": "若還有第 4 個重要維度，請補充於此（可空白跳過）。",
+        "required": false,
+        "inputType": "text"
+      },
+      {
+        "key": "subtask_5",
+        "label": "步驟 5：第 5 個子問題與整合順序（選填）",
+        "placeholder": "寫出第 5 個子問題，或說明這幾個子問題應先解決哪一個？",
+        "helperText": "指出子問題之間的因果或優先順序，能讓拆解更有系統性。",
+        "required": false,
+        "inputType": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "gapanalysis",
+    "tag": "#gapanalysis",
+    "name": "差距分析",
+    "definition": "精準評估現有工具與資料能解決哪些部分，哪些缺口需要新的解決方案。",
+    "coreQuestions": [
+      "現有資料與工具已經能確實回答哪些問題？",
+      "距離做出可靠決策，還缺少哪些關鍵證據、尺度或工具？",
+      "我們要如何取得或替代這些缺少的資訊？"
+    ],
+    "rubric": {
+      "1": "缺乏知識，無法說明該思考習慣的意義。",
+      "2": "能說出概念，但應用有明顯錯誤。",
+      "3": "能在提示下基本正確應用。",
+      "4": "能獨立且完整地應用，並說明理由。",
+      "5": "能深刻且創新地應用，並遷移到新情境。"
+    },
+    "wizardFields": [
+      {
+        "key": "existing_assets",
+        "label": "步驟 1：「已有」現有資料與工具盤點",
+        "placeholder": "列出簡報與資料表中已經具備的觀測數據、地圖或方法，並標記資料列編號...",
+        "helperText": "只寫確定已經擁有的事實與工具，不要混入推測。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "missing_gaps",
+        "label": "步驟 2：「缺少」關鍵知識與證據缺口",
+        "placeholder": "哪些問題是現有資料無法回答的？（例如時間尺度太短、缺乏地下水位、沒有成本數據...）",
+        "helperText": "明確區分「目前查無證據」與「已確認事實」的差距。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "bridge_plan",
+        "label": "步驟 3：填補缺口的具體方案",
+        "placeholder": "針對上述缺口，需要設計什麼實驗、補充什麼現地觀測，或如何降低決策風險？",
+        "helperText": "思考如何在資料不完美的情況下提出負責任的補強行動。",
+        "required": true,
+        "inputType": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "constraints",
+    "tag": "#constraints",
+    "name": "約束條件分析",
+    "definition": "釐清情境中的邊界條件與不可逾越的實體、法律或資源限制。",
+    "coreQuestions": [
+      "哪些是絕對無法改變的自然物理法則或地質限制？",
+      "哪些是預算、時間、法規或空間上的硬性邊界？",
+      "任何提案如果違反這些限制，會發生什麼後果？"
+    ],
+    "rubric": {
+      "1": "缺乏知識，無法說明該思考習慣的意義。",
+      "2": "能說出概念，但應用有明顯錯誤。",
+      "3": "能在提示下基本正確應用。",
+      "4": "能獨立且完整地應用，並說明理由。",
+      "5": "能深刻且創新地應用，並遷移到新情境。"
+    },
+    "wizardFields": [
+      {
+        "key": "physical_limits",
+        "label": "步驟 1：實體與自然物理硬性限制",
+        "placeholder": "例如：板塊運動速率、岩層抗剪強度、重力排水坡度、蓄洪空間上限...",
+        "helperText": "寫出大自然的物理法則或地質構造所設下的紅線。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "resource_legal_limits",
+        "label": "步驟 2：資源、預算、法規與時間限制",
+        "placeholder": "例如：政府防洪預算上限、土地徵收法規、工期 18 個月限制...",
+        "helperText": "現實世界中人為制度與資源分配的硬性邊界。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "feasible_zone",
+        "label": "步驟 3：排除不可行方案與可行空間",
+        "placeholder": "基於上述硬性限制，哪些看似美好但做不到的方案必須淘汰？留下什麼可行空間？",
+        "helperText": "把限制當成設計的邊界，推導真正落地的選項。",
+        "required": true,
+        "inputType": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "plausibility",
+    "tag": "#plausibility",
+    "name": "合理性評估",
+    "definition": "檢驗主張或假說在邏輯上、內部與外部的一致性與合理程度。",
+    "coreQuestions": [
+      "這個說法內部的因果推論是否自相矛盾？有沒有把「相關性」錯當成「因果性」？",
+      "主張中的數字、數量級與單位，是否符合基本地科常識與外部事實？",
+      "如果有反例存在，這個主張還成立嗎？"
+    ],
+    "rubric": {
+      "1": "缺乏知識，無法說明該思考習慣的意義。",
+      "2": "能說出概念，但應用有明顯錯誤。",
+      "3": "能在提示下基本正確應用。",
+      "4": "能獨立且完整地應用，並說明理由。",
+      "5": "能深刻且創新地應用，並遷移到新情境。"
+    },
+    "wizardFields": [
+      {
+        "key": "target_claim",
+        "label": "步驟 1：列出待檢驗的主張或假說",
+        "placeholder": "寫下你要檢驗的某個論點、新聞說法或初步假設...",
+        "helperText": "先精確引述要檢查的說法，避免誤解原意。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "internal_consistency",
+        "label": "步驟 2：內部一致性與因果邏輯檢查",
+        "placeholder": "論據能推出結論嗎？數據之間有沒有前後矛盾、偷換概念或把相關當因果？",
+        "helperText": "檢查推論鏈條有沒有斷裂或過度推論。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "external_consistency",
+        "label": "步驟 3：外部實證與合理性判定",
+        "placeholder": "對照地球科學原理與參考數據，這個主張的合理程度高嗎？為什麼？",
+        "helperText": "給出明確的合理性判斷，並附上至少一項具體數據或自然律佐證。",
+        "required": true,
+        "inputType": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "powerdynamics",
+    "tag": "#powerdynamics",
+    "name": "權力動態分析",
+    "definition": "辨識不同利害關係人的權力類型、行使方式及其對決策的影響。",
+    "coreQuestions": [
+      "這個議題牽涉到哪些利害關係人（居民、地方政府、中央機關、工程業者、學界、媒體）？",
+      "他們各自握有哪種權力（法規強制力、預算分配權、專業話語權、輿論動員力）？",
+      "如果利益衝突發生，誰的聲音容易被忽略？如何設計兼顧公平與執行的機制？"
+    ],
+    "rubric": {
+      "1": "缺乏知識，無法說明該思考習慣的意義。",
+      "2": "能說出概念，但應用有明顯錯誤。",
+      "3": "能在提示下基本正確應用。",
+      "4": "能獨立且完整地應用，並說明理由。",
+      "5": "能深刻且創新地應用，並遷移到新情境。"
+    },
+    "wizardFields": [
+      {
+        "key": "stakeholders",
+        "label": "步驟 1：辨識關鍵利害關係人與立場",
+        "placeholder": "列出至少 3 類受影響或能影響決策的群體，以及他們最在乎的利益...",
+        "helperText": "別只想到政府與居民，也想想弱勢族群、業者或自然環境的代言者。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "power_mechanisms",
+        "label": "步驟 2：分析權力類型與行使方式",
+        "placeholder": "誰掌握預算、法規審查或媒體聲量？他們會如何推動或阻擋方案？",
+        "helperText": "分析「正式制度權力」與「非正式影響力（如輿論、抗爭、專業背書）」。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "decision_impact",
+        "label": "步驟 3：對最終決策與溝通策略的影響",
+        "placeholder": "面對這樣的權力結構，你的方案應如何調整溝通或補償機制才能落地？",
+        "helperText": "好的科學方案若無視權力動態，往往會在現實中寸步難行。",
+        "required": true,
+        "inputType": "textarea"
+      }
+    ]
+  },
+  {
+    "id": "selflearning",
+    "tag": "#selflearning",
+    "name": "自主學習",
+    "definition": "掌握自我引導學習的具體技巧，能自己補足不熟悉的知識。",
+    "coreQuestions": [
+      "在這個任務中，我察覺到自己哪個專有名詞或科學原理還不夠清楚？",
+      "我要用什麼有效策略（查證課本、拆解概念、向資料助理查核、設計對照假設）來學會它？",
+      "學完之後，我原本的想法發生了什麼改變？"
+    ],
+    "rubric": {
+      "1": "缺乏知識，無法說明該思考習慣的意義。",
+      "2": "能說出概念，但應用有明顯錯誤。",
+      "3": "能在提示下基本正確應用。",
+      "4": "能獨立且完整地應用，並說明理由。",
+      "5": "能深刻且創新地應用，並遷移到新情境。"
+    },
+    "wizardFields": [
+      {
+        "key": "knowledge_blindspot",
+        "label": "步驟 1：定位我的知識盲區",
+        "placeholder": "在閱讀這份資料時，哪個科學概念、指標或背景脈絡是我原本不懂或不確定的？",
+        "helperText": "誠實指出「我還不懂什麼」，是自主學習的起點。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "learning_strategy",
+        "label": "步驟 2：我的自主查證與學習策略",
+        "placeholder": "我打算用什麼方式弄懂它？（例如：比對不同資料列、拆解定義、對石博士提出假設驗證...）",
+        "helperText": "避免只說「上網查」，寫出具體要核對的關鍵問題與檢驗方法。",
+        "required": true,
+        "inputType": "textarea"
+      },
+      {
+        "key": "concept_update",
+        "label": "步驟 3：學習後的認知修正",
+        "placeholder": "經過查證與思考後，我學到了什麼新觀念？這如何修正了我一開始的直覺？",
+        "helperText": "記錄自己思考轉變的軌跡。",
+        "required": true,
+        "inputType": "textarea"
+      }
+    ]
+  }
+]

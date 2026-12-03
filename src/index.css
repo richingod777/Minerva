@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --academy-navy: #0D1B2A;
+    --academy-navy-soft: #13263B;
+    --academy-ivory: #F7F5EE;
+    --academy-paper: #FFFFFF;
+    --academy-stone: #ECE8DD;
+    --academy-border: #D8D2C3;
+    --academy-gold: #C49A3D;
+    --academy-gold-deep: #967121;
+    --academy-ink: #162230;
+    --academy-muted: #526071;
+  }
+
+  html {
+    font-family: 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+    background-color: var(--academy-ivory);
+    color: var(--academy-ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: 'Noto Serif TC', Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono {
+    font-family: 'IBM Plex Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 3px solid #C49A3D;
+    outline-offset: 2px;
+  }
+}
+
+.font-scale-standard {
+  font-size: 16px;
+}
+
+.font-scale-large {
+  font-size: 18px;
+}
+
+.font-scale-xlarge {
+  font-size: 20px;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-page {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+  }
+}
